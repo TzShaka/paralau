@@ -1,0 +1,35 @@
+name: eventos
+description: "A new Flutter project."
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.15.3
+  cloud_firestore: ^4.13.6
+  shared_preferences: ^2.2.2
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.6
+  file_picker: ^8.1.2
+  excel: ^2.1.0
+  app_links: ^3.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Añadir assets para los iconos
+  assets:
+    - assets/icons/
